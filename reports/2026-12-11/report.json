@@ -1,0 +1,1216 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-11",
+  "generated_at": "2026-12-12T12:54:09.551015+09:00",
+  "total_disclosures": 1087,
+  "sections": {
+    "수주/계약": [
+      {
+        "corp_name": "HJ중공업",
+        "corp_code": "00633835",
+        "stock_code": "097230",
+        "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
+        "rcept_no": "20261211800208",
+        "flr_nm": "HJ중공업",
+        "market_cap": null
+      },
+      {
+        "corp_name": "S-Oil",
+        "corp_code": "00138279",
+        "stock_code": "010950",
+        "report_nm": "단일판매ㆍ공급계약체결              ",
+        "rcept_no": "20261211800354",
+        "flr_nm": "S-Oil",
+        "market_cap": null
+      },
+      {
+        "corp_name": "SFA넥셀",
+        "corp_code": "01090471",
+        "stock_code": "222080",
+        "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
+        "rcept_no": "20261211900445",
+        "flr_nm": "SFA넥셀",
+        "market_cap": null
+      },
+      {
+        "corp_name": "경농",
+        "corp_code": "00101433",
+        "stock_code": "002100",
+        "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
+        "rcept_no": "20261211800994",
+        "flr_nm": "경농",
+        "market_cap": null
+      },
+      {
+        "corp_name": "계룡건설산업",
+        "corp_code": "00102432",
+        "stock_code": "013580",
+        "report_nm": "단일판매ㆍ공급계약체결              ",
+        "rcept_no": "20261211800557",
+        "flr_nm": "계룡건설산업",
+        "market_cap": null
+      },
+      {
+        "corp_name": "금화피에스시",
+        "corp_code": "00176516",
+        "stock_code": "036190",
+        "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
+        "rcept_no": "20261211900459",
+        "flr_nm": "금화피에스시",
+        "market_cap": null
+      },
+      {
+        "corp_name": "남화토건",
+        "corp_code": "00108001",
+        "stock_code": "091590",
+        "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
+        "rcept_no": "20261211900681",
+        "flr_nm": "남화토건",
+        "market_cap": null
+      },
+      {
+        "corp_name": "대우건설",
+        "corp_code": "00124540",
+        "stock_code": "047040",
+        "report_nm": "단일판매ㆍ공급계약체결              ",
+        "rcept_no": "20261211801339",
+        "flr_nm": "대우건설",
+        "market_cap": null
+      },
+      {
+        "corp_name": "동성제약",
+        "corp_code": "00116268",
+        "stock_code": "002210",
+        "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
+        "rcept_no": "20261211801376",
+        "flr_nm": "동성제약",
+        "market_cap": null
+      },
+      {
+        "corp_name": "동아지질",
+        "corp_code": "00178754",
+        "stock_code": "028100",
+        "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
+        "rcept_no": "20261211800735",
+        "flr_nm": "동아지질",
+        "market_cap": null
+      },
+      {
+        "corp_name": "디바이스",
+        "corp_code": "00624509",
+        "stock_code": "187870",
+        "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
+        "rcept_no": "20261211900512",
+        "flr_nm": "디바이스",
+        "market_cap": null
+      },
+      {
+        "corp_name": "디바이스",
+        "corp_code": "00624509",
+        "stock_code": "187870",
+        "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
+        "rcept_no": "20261211900594",
+        "flr_nm": "디바이스",
+        "market_cap": null
+      },
+      {
+        "corp_name": "디아이티",
+        "corp_code": "00576798",
+        "stock_code": "110990",
+        "report_nm": "단일판매ㆍ공급계약체결              ",
+        "rcept_no": "20261211900295",
+        "flr_nm": "디아이티",
+        "market_cap": null
+      },
+      {
+        "corp_name": "비츠로시스",
+        "corp_code": "00201432",
+        "stock_code": "054220",
+        "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
+        "rcept_no": "20261211901354",
+        "flr_nm": "비츠로시스",
+        "market_cap": null
+      },
+      {
+        "corp_name": "삼호개발",
+        "corp_code": "00128980",
+        "stock_code": "010960",
+        "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
+        "rcept_no": "20261211801236",
+        "flr_nm": "삼호개발",
+        "market_cap": null
+      },
+      {
+        "corp_name": "에이럭스",
+        "corp_code": "01641600",
+        "stock_code": "475580",
+        "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
+        "rcept_no": "20261211900697",
+        "flr_nm": "에이럭스",
+        "market_cap": null
+      },
+      {
+        "corp_name": "우원개발",
+        "corp_code": "00363246",
+        "stock_code": "046940",
+        "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
+        "rcept_no": "20261211900397",
+        "flr_nm": "우원개발",
+        "market_cap": null
+      },
+      {
+        "corp_name": "원일티엔아이",
+        "corp_code": "00488244",
+        "stock_code": "136150",
+        "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
+        "rcept_no": "20261211901089",
+        "flr_nm": "원일티엔아이",
+        "market_cap": null
+      },
+      {
+        "corp_name": "원일티엔아이",
+        "corp_code": "00488244",
+        "stock_code": "136150",
+        "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
+        "rcept_no": "20261211901102",
+        "flr_nm": "원일티엔아이",
+        "market_cap": null
+      },
+      {
+        "corp_name": "제이에스링크",
+        "corp_code": "00642541",
+        "stock_code": "127120",
+        "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
+        "rcept_no": "20261211900933",
+        "flr_nm": "제이에스링크",
+        "market_cap": null
+      },
+      {
+        "corp_name": "퀄리타스반도체",
+        "corp_code": "01584183",
+        "stock_code": "432720",
+        "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
+        "rcept_no": "20261211900230",
+        "flr_nm": "퀄리타스반도체",
+        "market_cap": null
+      },
+      {
+        "corp_name": "태성",
+        "corp_code": "01366000",
+        "stock_code": "323280",
+        "report_nm": "단일판매ㆍ공급계약체결              ",
+        "rcept_no": "20261211900646",
+        "flr_nm": "태성",
+        "market_cap": null
+      },
+      {
+        "corp_name": "프레스티지바이오로직스",
+        "corp_code": "01258428",
+        "stock_code": "334970",
+        "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
+        "rcept_no": "20261211900483",
+        "flr_nm": "프레스티지바이오로직스",
+        "market_cap": null
+      },
+      {
+        "corp_name": "한국정밀기계",
+        "corp_code": "00257732",
+        "stock_code": "101680",
+        "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자율공시)              ",
+        "rcept_no": "20261211900485",
+        "flr_nm": "한국정밀기계",
+        "market_cap": null
+      },
+      {
+        "corp_name": "한컴라이프케어",
+        "corp_code": "00534598",
+        "stock_code": "372910",
+        "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
+        "rcept_no": "20261211801230",
+        "flr_nm": "한컴라이프케어",
+        "market_cap": null
+      }
+    ],
+    "지분 변동 — 약식보고": [
+      {
+        "corp_name": "LB세미콘",
+        "corp_code": "00412348",
+        "stock_code": "061970",
+        "report_nm": "주식등의대량보유상황보고서(약식)",
+        "rcept_no": "20261211000563",
+        "flr_nm": "LAPISSemiconductorCo.,Ltd.",
+        "market_cap": null,
+        "holding": {
+          "reporter": "LAPISSemiconductorCo.,Ltd.",
+          "current": "3.55",
+          "previous": "5.34",
+          "reason": "보유한 투자 주식 일부 처분"
+        }
+      },
+      {
+        "corp_name": "MDS스피어",
+        "corp_code": "00103130",
+        "stock_code": "009810",
+        "report_nm": "주식등의대량보유상황보고서(약식)",
+        "rcept_no": "20261211000593",
+        "flr_nm": "파워넷",
+        "market_cap": null,
+        "holding": {
+          "reporter": "파워넷",
+          "current": "11.32",
+          "previous": "0.00",
+          "reason": "전환사채권 취득"
+        }
+      },
+      {
+        "corp_name": "고영",
+        "corp_code": "00579999",
+        "stock_code": "098460",
+        "report_nm": "주식등의대량보유상황보고서(약식)",
+        "rcept_no": "20261211000400",
+        "flr_nm": "J.P.MORGANSECURITIESPLC",
+        "market_cap": null,
+        "holding": {
+          "reporter": "J.P.MORGANSECURITIESPLC",
+          "current": "6.14",
+          "previous": "6.21",
+          "reason": "특별관계자 변동"
+        }
+      },
+      {
+        "corp_name": "기가비스",
+        "corp_code": "00765569",
+        "stock_code": "420770",
+        "report_nm": "주식등의대량보유상황보고서(약식)",
+        "rcept_no": "20261211000566",
+        "flr_nm": "이재곤",
+        "market_cap": null,
+        "holding": {
+          "reporter": "이재곤",
+          "current": "12.47",
+          "previous": "0.00",
+          "reason": "임원 퇴임에 따른 특별관계 해소로 단독 보고의무 발생(신규보고)"
+        }
+      },
+      {
+        "corp_name": "기가비스",
+        "corp_code": "00765569",
+        "stock_code": "420770",
+        "report_nm": "주식등의대량보유상황보고서(약식)",
+        "rcept_no": "20261211000675",
+        "flr_nm": "이재곤",
+        "market_cap": null,
+        "holding": {
+          "reporter": "이재곤",
+          "current": "9.94",
+          "previous": "12.47",
+          "reason": "장내 시간외대량매매에 따른 보유주식등의 감소"
+        }
+      },
+      {
+        "corp_name": "삼아알미늄",
+        "corp_code": "00126779",
+        "stock_code": "006110",
+        "report_nm": "주식등의대량보유상황보고서(약식)",
+        "rcept_no": "20261211000597",
+        "flr_nm": "J.P.MORGANSECURITIESPLC",
+        "market_cap": null,
+        "holding": {
+          "reporter": "J.P.MORGANSECURITIESPLC",
+          "current": "4.42",
+          "previous": "5.60",
+          "reason": "보유비율 변동"
+        }
+      },
+      {
+        "corp_name": "알파칩스",
+        "corp_code": "00605124",
+        "stock_code": "117670",
+        "report_nm": "주식등의대량보유상황보고서(약식)",
+        "rcept_no": "20261211000577",
+        "flr_nm": "수성자산운용",
+        "market_cap": null,
+        "holding": {
+          "reporter": "수성자산운용",
+          "current": "11.19",
+          "previous": "0.00",
+          "reason": "제13회차 사모 전환사채 인수에 따른 신규보고"
+        }
+      },
+      {
+        "corp_name": "인카금융서비스",
+        "corp_code": "01013694",
+        "stock_code": "211050",
+        "report_nm": "주식등의대량보유상황보고서(약식)",
+        "rcept_no": "20261211000243",
+        "flr_nm": "머스트자산운용",
+        "market_cap": null,
+        "holding": {
+          "reporter": "머스트자산운용",
+          "current": "5.38",
+          "previous": "0.00",
+          "reason": "5% 이상 신규 보고"
+        }
+      },
+      {
+        "corp_name": "폴라리스AI",
+        "corp_code": "00369213",
+        "stock_code": "039980",
+        "report_nm": "주식등의대량보유상황보고서(약식)",
+        "rcept_no": "20261211000654",
+        "flr_nm": "폴라리스우노",
+        "market_cap": null,
+        "holding": {
+          "reporter": "폴라리스우노",
+          "current": "13.79",
+          "previous": "40.86",
+          "reason": "특별관계 해소 및 보유목적 변경"
+        }
+      },
+      {
+        "corp_name": "폴라리스우노",
+        "corp_code": "00663669",
+        "stock_code": "114630",
+        "report_nm": "주식등의대량보유상황보고서(약식)",
+        "rcept_no": "20261211000588",
+        "flr_nm": "폴라리스세원",
+        "market_cap": null,
+        "holding": {
+          "reporter": "폴라리스세원",
+          "current": "17.84",
+          "previous": "51.84",
+          "reason": "보유비율 변동, 특별관계 해소 및 보유 목적 변경"
+        }
+      }
+    ],
+    "실적 변동": [
+      {
+        "corp_name": "유비온",
+        "corp_code": "00531078",
+        "stock_code": "084440",
+        "report_nm": "[기재정정]매출액또는손익구조30%(대규모법인은15%)이상변동              ",
+        "rcept_no": "20261211900650",
+        "flr_nm": "유비온",
+        "market_cap": null
+      }
+    ],
+    "자본 변동": [
+      {
+        "corp_name": "DSC인베스트먼트",
+        "corp_code": "01109715",
+        "stock_code": "241520",
+        "report_nm": "자기주식처분결과보고서",
+        "rcept_no": "20261211000510",
+        "flr_nm": "DSC인베스트먼트",
+        "market_cap": null
+      },
+      {
+        "corp_name": "GRT",
+        "corp_code": "01170962",
+        "stock_code": "900290",
+        "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+        "rcept_no": "20261211000346",
+        "flr_nm": "GRT",
+        "market_cap": null
+      },
+      {
+        "corp_name": "MSDI",
+        "corp_code": "00615723",
+        "stock_code": "123010",
+        "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+        "rcept_no": "20261211000347",
+        "flr_nm": "MSDI",
+        "market_cap": null
+      },
+      {
+        "corp_name": "MSDI",
+        "corp_code": "00615723",
+        "stock_code": "123010",
+        "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+        "rcept_no": "20261211000600",
+        "flr_nm": "MSDI",
+        "market_cap": null
+      },
+      {
+        "corp_name": "MSDI",
+        "corp_code": "00615723",
+        "stock_code": "123010",
+        "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+        "rcept_no": "20261211000643",
+        "flr_nm": "MSDI",
+        "market_cap": null
+      },
+      {
+        "corp_name": "NICE",
+        "corp_code": "00158316",
+        "stock_code": "034310",
+        "report_nm": "유상증자결정(종속회사의주요경영사항)              ",
+        "rcept_no": "20261211801203",
+        "flr_nm": "NICE",
+        "market_cap": null
+      },
+      {
+        "corp_name": "SK",
+        "corp_code": "00181712",
+        "stock_code": "034730",
+        "report_nm": "주요사항보고서(자기주식처분결정)",
+        "rcept_no": "20261211000200",
+        "flr_nm": "SK",
+        "market_cap": null
+      },
+      {
+        "corp_name": "TS트릴리온",
+        "corp_code": "01353024",
+        "stock_code": "317240",
+        "report_nm": "주요사항보고서(유상증자결정)",
+        "rcept_no": "20261211000692",
+        "flr_nm": "TS트릴리온",
+        "market_cap": null
+      },
+      {
+        "corp_name": "님블뉴런",
+        "corp_code": "01532524",
+        "stock_code": "",
+        "report_nm": "특수관계인에대한전환사채발행의결",
+        "rcept_no": "20261211000311",
+        "flr_nm": "님블뉴런",
+        "market_cap": null
+      },
+      {
+        "corp_name": "동해에이아이제1캠퍼스",
+        "corp_code": "02040598",
+        "stock_code": "",
+        "report_nm": "특수관계인의유상증자참여",
+        "rcept_no": "20261211000431",
+        "flr_nm": "동해에이아이제1캠퍼스",
+        "market_cap": null
+      },
+      {
+        "corp_name": "동해에이아이제2캠퍼스",
+        "corp_code": "02040631",
+        "stock_code": "",
+        "report_nm": "특수관계인의유상증자참여",
+        "rcept_no": "20261211000436",
+        "flr_nm": "동해에이아이제2캠퍼스",
+        "market_cap": null
+      },
+      {
+        "corp_name": "동해에이아이제3캠퍼스",
+        "corp_code": "02040640",
+        "stock_code": "",
+        "report_nm": "특수관계인의유상증자참여",
+        "rcept_no": "20261211000439",
+        "flr_nm": "동해에이아이제3캠퍼스",
+        "market_cap": null
+      },
+      {
+        "corp_name": "빅텐츠",
+        "corp_code": "00550082",
+        "stock_code": "210120",
+        "report_nm": "주요사항보고서(자기전환사채만기전취득결정)",
+        "rcept_no": "20261211000319",
+        "flr_nm": "빅텐츠",
+        "market_cap": null
+      },
+      {
+        "corp_name": "셀리드",
+        "corp_code": "01235296",
+        "stock_code": "299660",
+        "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+        "rcept_no": "20261211000521",
+        "flr_nm": "셀리드",
+        "market_cap": null
+      },
+      {
+        "corp_name": "슈피겐코리아",
+        "corp_code": "00917861",
+        "stock_code": "192440",
+        "report_nm": "권리락              (무상증자)",
+        "rcept_no": "20261211901249",
+        "flr_nm": "코스닥시장본부",
+        "market_cap": null
+      },
+      {
+        "corp_name": "신테카바이오",
+        "corp_code": "01344336",
+        "stock_code": "226330",
+        "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+        "rcept_no": "20261211000592",
+        "flr_nm": "신테카바이오",
+        "market_cap": null
+      },
+      {
+        "corp_name": "쎄노텍",
+        "corp_code": "01091054",
+        "stock_code": "222420",
+        "report_nm": "자기주식취득결과보고서",
+        "rcept_no": "20261211000284",
+        "flr_nm": "쎄노텍",
+        "market_cap": null
+      },
+      {
+        "corp_name": "아미코젠",
+        "corp_code": "00545734",
+        "stock_code": "092040",
+        "report_nm": "주요사항보고서(유상증자결정)",
+        "rcept_no": "20261211000003",
+        "flr_nm": "아미코젠",
+        "market_cap": null
+      },
+      {
+        "corp_name": "아셈스",
+        "corp_code": "00922304",
+        "stock_code": "136410",
+        "report_nm": "주요사항보고서(자기주식취득신탁계약체결결정)",
+        "rcept_no": "20261211000085",
+        "flr_nm": "아셈스",
+        "market_cap": null
+      },
+      {
+        "corp_name": "아이티엠반도체",
+        "corp_code": "00579980",
+        "stock_code": "084850",
+        "report_nm": "주요사항보고서(유상증자결정)",
+        "rcept_no": "20261211000557",
+        "flr_nm": "아이티엠반도체",
+        "market_cap": null
+      },
+      {
+        "corp_name": "아이티엠반도체",
+        "corp_code": "00579980",
+        "stock_code": "084850",
+        "report_nm": "주요사항보고서(전환사채권발행결정)",
+        "rcept_no": "20261211000611",
+        "flr_nm": "아이티엠반도체",
+        "market_cap": null
+      },
+      {
+        "corp_name": "아이티엠반도체",
+        "corp_code": "00579980",
+        "stock_code": "084850",
+        "report_nm": "주요사항보고서(전환사채권발행결정)",
+        "rcept_no": "20261211000612",
+        "flr_nm": "아이티엠반도체",
+        "market_cap": null
+      },
+      {
+        "corp_name": "아이티엠반도체",
+        "corp_code": "00579980",
+        "stock_code": "084850",
+        "report_nm": "주요사항보고서(자기전환사채만기전취득결정)",
+        "rcept_no": "20261211000674",
+        "flr_nm": "아이티엠반도체",
+        "market_cap": null
+      },
+      {
+        "corp_name": "에이프로",
+        "corp_code": "00604268",
+        "stock_code": "262260",
+        "report_nm": "주요사항보고서(자기전환사채만기전취득결정)",
+        "rcept_no": "20261211000658",
+        "flr_nm": "에이프로",
+        "market_cap": null
+      },
+      {
+        "corp_name": "엔엑스씨",
+        "corp_code": "00290223",
+        "stock_code": "",
+        "report_nm": "감자결정",
+        "rcept_no": "20261211000466",
+        "flr_nm": "엔엑스씨",
+        "market_cap": null
+      },
+      {
+        "corp_name": "여천NCC",
+        "corp_code": "00278373",
+        "stock_code": "",
+        "report_nm": "주요사항보고서(유상증자결정)",
+        "rcept_no": "20261211000259",
+        "flr_nm": "여천NCC",
+        "market_cap": null
+      },
+      {
+        "corp_name": "여천NCC",
+        "corp_code": "00278373",
+        "stock_code": "",
+        "report_nm": "주요사항보고서(유상증자결정)",
+        "rcept_no": "20261211000261",
+        "flr_nm": "여천NCC",
+        "market_cap": null
+      },
+      {
+        "corp_name": "이녹스첨단소재",
+        "corp_code": "01237540",
+        "stock_code": "272290",
+        "report_nm": "유상증자결정(종속회사의주요경영사항)              ",
+        "rcept_no": "20261211900861",
+        "flr_nm": "이녹스첨단소재",
+        "market_cap": null
+      },
+      {
+        "corp_name": "제일엠앤에스",
+        "corp_code": "00528791",
+        "stock_code": "412540",
+        "report_nm": "[기재정정]주요사항보고서(감자결정)",
+        "rcept_no": "20261211000269",
+        "flr_nm": "제일엠앤에스",
+        "market_cap": null
+      },
+      {
+        "corp_name": "제일엠앤에스",
+        "corp_code": "00528791",
+        "stock_code": "412540",
+        "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+        "rcept_no": "20261211000281",
+        "flr_nm": "제일엠앤에스",
+        "market_cap": null
+      },
+      {
+        "corp_name": "코스맥스",
+        "corp_code": "01009789",
+        "stock_code": "192820",
+        "report_nm": "유상증자결정(종속회사의주요경영사항)              ",
+        "rcept_no": "20261211801366",
+        "flr_nm": "코스맥스",
+        "market_cap": null
+      },
+      {
+        "corp_name": "큐리언트",
+        "corp_code": "01042650",
+        "stock_code": "115180",
+        "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+        "rcept_no": "20261211000443",
+        "flr_nm": "큐리언트",
+        "market_cap": null
+      },
+      {
+        "corp_name": "큐리언트",
+        "corp_code": "01042650",
+        "stock_code": "115180",
+        "report_nm": "[기재정정]주요사항보고서(전환사채권발행결정)",
+        "rcept_no": "20261211000450",
+        "flr_nm": "큐리언트",
+        "market_cap": null
+      },
+      {
+        "corp_name": "토스플레이스",
+        "corp_code": "01825947",
+        "stock_code": "",
+        "report_nm": "유상증자결정",
+        "rcept_no": "20261211000440",
+        "flr_nm": "토스플레이스",
+        "market_cap": null
+      },
+      {
+        "corp_name": "토스플레이스",
+        "corp_code": "01825947",
+        "stock_code": "",
+        "report_nm": "특수관계인의유상증자참여",
+        "rcept_no": "20261211000449",
+        "flr_nm": "토스플레이스",
+        "market_cap": null
+      },
+      {
+        "corp_name": "포니링크",
+        "corp_code": "00392691",
+        "stock_code": "064800",
+        "report_nm": "주요사항보고서(자기주식처분결정)",
+        "rcept_no": "20261211000500",
+        "flr_nm": "포니링크",
+        "market_cap": null
+      },
+      {
+        "corp_name": "피스피스스튜디오",
+        "corp_code": "01755259",
+        "stock_code": "0117P0",
+        "report_nm": "주요사항보고서(자기주식취득결정)",
+        "rcept_no": "20261211000363",
+        "flr_nm": "피스피스스튜디오",
+        "market_cap": null
+      },
+      {
+        "corp_name": "피스피스스튜디오",
+        "corp_code": "01755259",
+        "stock_code": "0117P0",
+        "report_nm": "자기주식취득결과보고서",
+        "rcept_no": "20261211000382",
+        "flr_nm": "피스피스스튜디오",
+        "market_cap": null
+      },
+      {
+        "corp_name": "하이딥",
+        "corp_code": "01505186",
+        "stock_code": "365590",
+        "report_nm": "주요사항보고서(유상증자결정)",
+        "rcept_no": "20261211000520",
+        "flr_nm": "하이딥",
+        "market_cap": null
+      },
+      {
+        "corp_name": "하이딥",
+        "corp_code": "01505186",
+        "stock_code": "365590",
+        "report_nm": "주요사항보고서(자기전환사채만기전취득결정)",
+        "rcept_no": "20261211000555",
+        "flr_nm": "하이딥",
+        "market_cap": null
+      },
+      {
+        "corp_name": "한미반도체",
+        "corp_code": "00161383",
+        "stock_code": "042700",
+        "report_nm": "주요사항보고서(자기주식취득신탁계약체결결정)",
+        "rcept_no": "20261211000130",
+        "flr_nm": "한미반도체",
+        "market_cap": null
+      },
+      {
+        "corp_name": "한화머시너리앤서비스홀딩스",
+        "corp_code": "02042949",
+        "stock_code": "0220W0",
+        "report_nm": "유상증자결정(자회사의 주요경영사항)              ",
+        "rcept_no": "20261211800380",
+        "flr_nm": "한화머시너리앤서비스홀딩스",
+        "market_cap": null
+      },
+      {
+        "corp_name": "한화모멘텀",
+        "corp_code": "01857593",
+        "stock_code": "",
+        "report_nm": "유상증자결정",
+        "rcept_no": "20261211000135",
+        "flr_nm": "한화모멘텀",
+        "market_cap": null
+      },
+      {
+        "corp_name": "현대차증권",
+        "corp_code": "00137997",
+        "stock_code": "001500",
+        "report_nm": "주요사항보고서(자기주식처분결정)",
+        "rcept_no": "20261211000550",
+        "flr_nm": "현대차증권",
+        "market_cap": null
+      }
+    ],
+    "M&A/투자": [
+      {
+        "corp_name": "DL",
+        "corp_code": "00109693",
+        "stock_code": "000210",
+        "report_nm": "타법인주식및출자증권처분결정(자회사의 주요경영사항)              ",
+        "rcept_no": "20261211800479",
+        "flr_nm": "DL",
+        "market_cap": null
+      },
+      {
+        "corp_name": "DL",
+        "corp_code": "00109693",
+        "stock_code": "000210",
+        "report_nm": "[기재정정]회사분할결정(종속회사의주요경영사항)              ",
+        "rcept_no": "20261211801340",
+        "flr_nm": "DL",
+        "market_cap": null
+      },
+      {
+        "corp_name": "IBKS제25호스팩",
+        "corp_code": "01949584",
+        "stock_code": "0099X0",
+        "report_nm": "주권매매거래정지              (SPAC 소멸합병)",
+        "rcept_no": "20261211900987",
+        "flr_nm": "코스닥시장본부",
+        "market_cap": null
+      },
+      {
+        "corp_name": "KX",
+        "corp_code": "00657987",
+        "stock_code": "122450",
+        "report_nm": "주요사항보고서(회사합병결정)",
+        "rcept_no": "20261211000560",
+        "flr_nm": "KX",
+        "market_cap": null
+      },
+      {
+        "corp_name": "NICE",
+        "corp_code": "00158316",
+        "stock_code": "034310",
+        "report_nm": "타법인주식및출자증권취득결정              ",
+        "rcept_no": "20261211801276",
+        "flr_nm": "NICE",
+        "market_cap": null
+      },
+      {
+        "corp_name": "POSCO홀딩스",
+        "corp_code": "00155319",
+        "stock_code": "005490",
+        "report_nm": "[기재정정]타법인주식및출자증권취득결정(자율공시)              ",
+        "rcept_no": "20261211800322",
+        "flr_nm": "POSCO홀딩스",
+        "market_cap": null
+      },
+      {
+        "corp_name": "더블유게임즈",
+        "corp_code": "01010110",
+        "stock_code": "192080",
+        "report_nm": "[기재정정]주요사항보고서(타법인주식및출자증권양수결정)",
+        "rcept_no": "20261211000532",
+        "flr_nm": "더블유게임즈",
+        "market_cap": null
+      },
+      {
+        "corp_name": "바이오플러스",
+        "corp_code": "00636656",
+        "stock_code": "099430",
+        "report_nm": "주요사항보고서(타법인주식및출자증권양도결정)",
+        "rcept_no": "20261211000661",
+        "flr_nm": "바이오플러스",
+        "market_cap": null
+      },
+      {
+        "corp_name": "비츠로시스",
+        "corp_code": "00201432",
+        "stock_code": "054220",
+        "report_nm": "주권매매거래정지              (주식의 병합, 분할 등 전자등록 변경, 말소)",
+        "rcept_no": "20261211901035",
+        "flr_nm": "코스닥시장본부",
+        "market_cap": null
+      },
+      {
+        "corp_name": "빅텐츠",
+        "corp_code": "00550082",
+        "stock_code": "210120",
+        "report_nm": "[기재정정]타법인주식및출자증권취득결정              ",
+        "rcept_no": "20261211900552",
+        "flr_nm": "빅텐츠",
+        "market_cap": null
+      },
+      {
+        "corp_name": "빅텐츠",
+        "corp_code": "00550082",
+        "stock_code": "210120",
+        "report_nm": "타법인주식및출자증권처분결정(자율공시)              ",
+        "rcept_no": "20261211900556",
+        "flr_nm": "빅텐츠",
+        "market_cap": null
+      },
+      {
+        "corp_name": "샘표식품",
+        "corp_code": "01167056",
+        "stock_code": "248170",
+        "report_nm": "[첨부정정]증권신고서(합병)",
+        "rcept_no": "20261211000352",
+        "flr_nm": "샘표식품",
+        "market_cap": null
+      },
+      {
+        "corp_name": "샘표식품",
+        "corp_code": "01167056",
+        "stock_code": "248170",
+        "report_nm": "[첨부정정]증권신고서(합병)",
+        "rcept_no": "20261211000384",
+        "flr_nm": "샘표식품",
+        "market_cap": null
+      },
+      {
+        "corp_name": "소프트캠프",
+        "corp_code": "01182408",
+        "stock_code": "258790",
+        "report_nm": "주요사항보고서(타법인주식및출자증권양도결정)",
+        "rcept_no": "20261211000442",
+        "flr_nm": "소프트캠프",
+        "market_cap": null
+      },
+      {
+        "corp_name": "에쓰씨엔지니어링",
+        "corp_code": "00121969",
+        "stock_code": "023960",
+        "report_nm": "주요사항보고서(타법인주식및출자증권양도결정)",
+        "rcept_no": "20261211000290",
+        "flr_nm": "에쓰씨엔지니어링",
+        "market_cap": null
+      },
+      {
+        "corp_name": "여천NCC",
+        "corp_code": "00278373",
+        "stock_code": "",
+        "report_nm": "주요사항보고서(영업양수결정)",
+        "rcept_no": "20261211000375",
+        "flr_nm": "여천NCC",
+        "market_cap": null
+      },
+      {
+        "corp_name": "여천NCC",
+        "corp_code": "00278373",
+        "stock_code": "",
+        "report_nm": "주요사항보고서(영업양수결정)",
+        "rcept_no": "20261211000418",
+        "flr_nm": "여천NCC",
+        "market_cap": null
+      },
+      {
+        "corp_name": "이녹스",
+        "corp_code": "00494476",
+        "stock_code": "088390",
+        "report_nm": "타법인주식및출자증권취득결정(자회사의 주요경영사항)              ",
+        "rcept_no": "20261211900847",
+        "flr_nm": "이녹스",
+        "market_cap": null
+      },
+      {
+        "corp_name": "이녹스첨단소재",
+        "corp_code": "01237540",
+        "stock_code": "272290",
+        "report_nm": "타법인주식및출자증권취득결정              ",
+        "rcept_no": "20261211900777",
+        "flr_nm": "이녹스첨단소재",
+        "market_cap": null
+      },
+      {
+        "corp_name": "코스맥스",
+        "corp_code": "01009789",
+        "stock_code": "192820",
+        "report_nm": "타법인주식및출자증권취득결정              ",
+        "rcept_no": "20261211801239",
+        "flr_nm": "코스맥스",
+        "market_cap": null
+      },
+      {
+        "corp_name": "코스맥스비티아이",
+        "corp_code": "00219574",
+        "stock_code": "044820",
+        "report_nm": "타법인주식및출자증권취득결정(자회사의 주요경영사항)              ",
+        "rcept_no": "20261211801328",
+        "flr_nm": "코스맥스비티아이",
+        "market_cap": null
+      },
+      {
+        "corp_name": "폴라리스우노",
+        "corp_code": "00663669",
+        "stock_code": "114630",
+        "report_nm": "타법인주식및출자증권취득결정              ",
+        "rcept_no": "20261211901379",
+        "flr_nm": "폴라리스우노",
+        "market_cap": null
+      },
+      {
+        "corp_name": "한화솔루션",
+        "corp_code": "00162461",
+        "stock_code": "009830",
+        "report_nm": "영업양도결정(종속회사의주요경영사항)              ",
+        "rcept_no": "20261211800698",
+        "flr_nm": "한화솔루션",
+        "market_cap": null
+      },
+      {
+        "corp_name": "한화솔루션",
+        "corp_code": "00162461",
+        "stock_code": "009830",
+        "report_nm": "영업양수결정(종속회사의주요경영사항)              ",
+        "rcept_no": "20261211800701",
+        "flr_nm": "한화솔루션",
+        "market_cap": null
+      },
+      {
+        "corp_name": "한화솔루션",
+        "corp_code": "00162461",
+        "stock_code": "009830",
+        "report_nm": "영업양도결정(자율공시)(종속회사의주요경영사항)              ",
+        "rcept_no": "20261211800780",
+        "flr_nm": "한화솔루션",
+        "market_cap": null
+      },
+      {
+        "corp_name": "한화솔루션",
+        "corp_code": "00162461",
+        "stock_code": "009830",
+        "report_nm": "영업양수결정(자율공시)(종속회사의주요경영사항)              ",
+        "rcept_no": "20261211800784",
+        "flr_nm": "한화솔루션",
+        "market_cap": null
+      },
+      {
+        "corp_name": "한화솔루션",
+        "corp_code": "00162461",
+        "stock_code": "009830",
+        "report_nm": "타법인주식및출자증권처분결정              ",
+        "rcept_no": "20261211800965",
+        "flr_nm": "한화솔루션",
+        "market_cap": null
+      }
+    ],
+    "기타 주요경영사항": [
+      {
+        "corp_name": "DL",
+        "corp_code": "00109693",
+        "stock_code": "000210",
+        "report_nm": "타인에대한채무보증결정(자회사의 주요경영사항)              ",
+        "rcept_no": "20261211800489",
+        "flr_nm": "DL",
+        "market_cap": null
+      },
+      {
+        "corp_name": "ESR켄달스퀘어리츠",
+        "corp_code": "01437186",
+        "stock_code": "365550",
+        "report_nm": "[기재정정]기타경영사항(자율공시)(종속회사의주요경영사항)              ",
+        "rcept_no": "20261211800794",
+        "flr_nm": "ESR켄달스퀘어리츠",
+        "market_cap": null
+      },
+      {
+        "corp_name": "HD한국조선해양",
+        "corp_code": "00164830",
+        "stock_code": "009540",
+        "report_nm": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정(자회사의 주요경영사항)              ",
+        "rcept_no": "20261211800774",
+        "flr_nm": "HD한국조선해양",
+        "market_cap": null
+      },
+      {
+        "corp_name": "HD현대",
+        "corp_code": "01205709",
+        "stock_code": "267250",
+        "report_nm": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정(자회사의 주요경영사항)              ",
+        "rcept_no": "20261211800787",
+        "flr_nm": "HD현대",
+        "market_cap": null
+      },
+      {
+        "corp_name": "KISCO홀딩스",
+        "corp_code": "00159740",
+        "stock_code": "001940",
+        "report_nm": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정(자회사의 주요경영사항)              ",
+        "rcept_no": "20261211800937",
+        "flr_nm": "KISCO홀딩스",
+        "market_cap": null
+      },
+      {
+        "corp_name": "금양",
+        "corp_code": "00106119",
+        "stock_code": "001570",
+        "report_nm": "투자판단관련주요경영사항              ",
+        "rcept_no": "20261211800954",
+        "flr_nm": "금양",
+        "market_cap": null
+      },
+      {
+        "corp_name": "다스코",
+        "corp_code": "00353878",
+        "stock_code": "058730",
+        "report_nm": "투자판단관련주요경영사항              ",
+        "rcept_no": "20261211800170",
+        "flr_nm": "다스코",
+        "market_cap": null
+      },
+      {
+        "corp_name": "동국홀딩스",
+        "corp_code": "00114792",
+        "stock_code": "001230",
+        "report_nm": "생산중단(자회사의 주요경영사항)              ",
+        "rcept_no": "20261211801001",
+        "flr_nm": "동국홀딩스",
+        "market_cap": null
+      },
+      {
+        "corp_name": "링크솔루션",
+        "corp_code": "01764099",
+        "stock_code": "474650",
+        "report_nm": "투자판단관련주요경영사항              ([국체과제 선정] 산업통상부 주관 우주·방산 부품용 600mm급 면조사 금속 적층제조)",
+        "rcept_no": "20261211900507",
+        "flr_nm": "링크솔루션",
+        "market_cap": null
+      },
+      {
+        "corp_name": "바이브컴퍼니",
+        "corp_code": "00403793",
+        "stock_code": "301300",
+        "report_nm": "투자판단관련주요경영사항              (경영지배인 선임의 건)",
+        "rcept_no": "20261211900815",
+        "flr_nm": "바이브컴퍼니",
+        "market_cap": null
+      },
+      {
+        "corp_name": "비츠로테크",
+        "corp_code": "00103644",
+        "stock_code": "042370",
+        "report_nm": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정(자회사의 주요경영사항)              ",
+        "rcept_no": "20261211900220",
+        "flr_nm": "비츠로테크",
+        "market_cap": null
+      },
+      {
+        "corp_name": "에넥스",
+        "corp_code": "00139764",
+        "stock_code": "011090",
+        "report_nm": "[기재정정]투자판단관련주요경영사항              ",
+        "rcept_no": "20261211800834",
+        "flr_nm": "에넥스",
+        "market_cap": null
+      },
+      {
+        "corp_name": "에임드바이오",
+        "corp_code": "01781999",
+        "stock_code": "0009K0",
+        "report_nm": "[기재정정]투자판단관련주요경영사항(임상시험계획승인신청)              (AMB303의 제 1상 임상시험계획 승인신청)",
+        "rcept_no": "20261211900952",
+        "flr_nm": "에임드바이오",
+        "market_cap": null
+      },
+      {
+        "corp_name": "코스맥스비티아이",
+        "corp_code": "00219574",
+        "stock_code": "044820",
+        "report_nm": "타인에대한채무보증결정(자회사의 주요경영사항)              ",
+        "rcept_no": "20261211801281",
+        "flr_nm": "코스맥스비티아이",
+        "market_cap": null
+      },
+      {
+        "corp_name": "코스맥스비티아이",
+        "corp_code": "00219574",
+        "stock_code": "044820",
+        "report_nm": "타인에대한채무보증결정(자회사의 주요경영사항)              ",
+        "rcept_no": "20261211801285",
+        "flr_nm": "코스맥스비티아이",
+        "market_cap": null
+      },
+      {
+        "corp_name": "코스맥스비티아이",
+        "corp_code": "00219574",
+        "stock_code": "044820",
+        "report_nm": "금전대여결정(자회사의 주요경영사항)              ",
+        "rcept_no": "20261211801293",
+        "flr_nm": "코스맥스비티아이",
+        "market_cap": null
+      },
+      {
+        "corp_name": "코스맥스비티아이",
+        "corp_code": "00219574",
+        "stock_code": "044820",
+        "report_nm": "금전대여결정(자회사의 주요경영사항)              ",
+        "rcept_no": "20261211801299",
+        "flr_nm": "코스맥스비티아이",
+        "market_cap": null
+      },
+      {
+        "corp_name": "페니트리움바이오",
+        "corp_code": "01409022",
+        "stock_code": "187660",
+        "report_nm": "투자판단관련주요경영사항              (항암 신약 후보물질인 페니트리움 관련 기술도입 계약 체결)",
+        "rcept_no": "20261211900004",
+        "flr_nm": "페니트리움바이오",
+        "market_cap": null
+      }
+    ]
+  },
+  "market": {
+    "caps": {},
+    "gainers": [],
+    "investors": {},
+    "warnings": [
+      "시장 데이터 수집 실패: 시가총액·순매수·급등 종목을 확인할 수 없습니다."
+    ]
+  },
+  "warnings": [
+    "시장 데이터 수집 실패: 시가총액·순매수·급등 종목을 확인할 수 없습니다."
+  ]
+}
