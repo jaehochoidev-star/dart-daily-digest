@@ -33,6 +33,8 @@ class MarketTests(unittest.TestCase):
         self.assertEqual(result['caps'], {'005930':100,'000660':200,'123456':300})
         self.assertEqual(result['caps_status'], 'ok')
         self.assertEqual(result['warnings'], [])
+        # Keep the operation suffix aligned with the official V3 documentation.
+        self.assertEqual(URL, 'https://apis.data.go.kr/1160100/GetStockSecuritiesInfoService_V3/getStockPriceInfo_V3')
         for call in s.get.call_args_list:
             self.assertEqual(call.args[0], URL)
             self.assertEqual(call.kwargs['params']['basDt'], day)

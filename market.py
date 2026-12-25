@@ -17,7 +17,7 @@ from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
 SOURCE = '금융위원회 주식시세정보 (공공데이터포털)'
-URL = 'https://apis.data.go.kr/1160100/GetStockSecuritiesInfoService_V3/getStockPriceInfo'
+URL = 'https://apis.data.go.kr/1160100/GetStockSecuritiesInfoService_V3/getStockPriceInfo_V3'
 PAGE_SIZE = 1000
 MAX_PAGES = 20
 MAX_LOOKBACK = 10
