@@ -1,64 +1,122 @@
-"""Optional KRX data through pykrx. Missing data is never reported as zero results."""
-from datetime import date
+"""Optional market caps using FSC's authorized public stock-price API.
+
+Use one completed observation date strictly before the disclosure date (as of
+that evening, today's prices are not published). Never blend dates/markets or
+treat a failed page as empty success.
+"""
+from datetime import date, timedelta
 import json
 import os
 from pathlib import Path
+import re
 import sys
+from urllib.parse import unquote
+
+import requests
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
+
+SOURCE = '금융위원회 주식시세정보 (공공데이터포털)'
+URL = 'https://apis.data.go.kr/1160100/GetStockSecuritiesInfoService_V3/getStockPriceInfo'
+PAGE_SIZE = 1000
+MAX_PAGES = 20
+MAX_LOOKBACK = 10
 
 
-def collect(day):
-    result = {'caps': {}, 'gainers': [], 'investors': {}, 'warnings': [],
-              'gainers_status': 'unavailable', 'date': day}
-    if date.fromisoformat(day).weekday() >= 5:
-        result['gainers_status'] = 'closed'
-        result['warnings'].append('주말: 시장 데이터 집계 대상이 아닙니다.')
-        return result
-    if not (os.environ.get('KRX_ID') and os.environ.get('KRX_PW')):
-        result['warnings'].append('KRX 로그인 미설정: 시가총액·순매수·급등 종목을 수집하려면 Actions Secrets에 KRX_ID와 KRX_PW를 등록하세요.')
-        return result
-    from pykrx import stock
-    stamp = day.replace('-', '')
-    for market in ['KOSPI', 'KOSDAQ']:
-        try:
-            frame = stock.get_market_cap_by_ticker(stamp, market=market)
-            if frame.empty or not (frame['시가총액'] > 0).any():
-                raise ValueError('empty')
-            result['caps'].update({str(ticker): int(row['시가총액']) for ticker, row in frame.iterrows()})
-        except Exception:
-            result['warnings'].append(f'{market} 시가총액 미수집 (휴장 또는 제공처 오류).')
-    gainers = []
-    gainers_ok = True
-    for market in ['KOSPI', 'KOSDAQ']:
-        try:
-            frame = stock.get_market_ohlcv_by_ticker(stamp, market=market, alternative=False)
-            if frame.empty or not (frame['거래량'] > 0).any():
-                raise ValueError('empty')
-            for ticker, row in frame[frame['등락률'] >= 5].iterrows():
-                gainers.append({'name': stock.get_market_ticker_name(ticker) or str(ticker),
-                                'ticker': str(ticker), 'market': market, 'change': float(row['등락률']),
-                                'close': int(row['종가']), 'value': int(row['거래대금'])})
-        except Exception:
-            gainers_ok = False
-            result['warnings'].append(f'{market} 급등 종목 미수집 (휴장 또는 제공처 오류).')
-    result['gainers'] = sorted(gainers, key=lambda x: -x['change'])
-    result['gainers_status'] = 'ok' if gainers_ok else 'partial' if gainers else 'unavailable'
-    for investor in ['외국인', '기관합계', '개인']:
-        rows = []
-        ok = True
-        for market in ['KOSPI', 'KOSDAQ']:
+class MarketError(RuntimeError):
+    pass
+
+
+def unavailable(day, warning):
+    return {'date': day, 'source': SOURCE, 'caps': {}, 'caps_as_of': None,
+            'caps_status': 'unavailable', 'warnings': [warning]}
+
+
+def get_page(session, key, day, market, page):
+    try:
+        response = session.get(URL, params={
+            'serviceKey': unquote(key), 'resultType': 'json',
+            'basDt': day.strftime('%Y%m%d'), 'mrktCls': market,
+            'numOfRows': PAGE_SIZE, 'pageNo': page,
+        }, timeout=(5, 10))
+        response.raise_for_status()
+        data = response.json()['response']
+        if str(data['header']['resultCode']) != '00':
+            raise MarketError('공공데이터 API 응답 오류. 활용신청·인증키·호출한도를 확인하세요.')
+        body = data['body']
+        total = int(body['totalCount'])
+        size = int(body['numOfRows'])
+        number = int(body['pageNo'])
+        items = body.get('items') or {}
+        rows = items.get('item', []) if isinstance(items, dict) else []
+        if isinstance(rows, dict):
+            rows = [rows]
+        if total < 0 or size < 1 or number != page or not isinstance(rows, list):
+            raise MarketError('공공데이터 페이지 정보 오류.')
+        if len(rows) != min(size, max(0, total - (page-1)*size)):
+            raise MarketError('공공데이터 페이지 누락.')
+        return total, size, rows
+    except (requests.RequestException, ValueError, KeyError, TypeError, AttributeError):
+        # Do not expose response bodies or request URLs: they can contain the key.
+        raise MarketError('공공데이터 API 통신 또는 응답 형식 오류.') from None
+
+
+def fetch_market(session, key, day, market):
+    caps = {}
+    expected = None
+    page_size = None
+    for page in range(1, MAX_PAGES + 1):
+        total, size, rows = get_page(session, key, day, market, page)
+        if expected is None:
+            expected, page_size = total, size
+        if total != expected or size != page_size:
+            raise MarketError('시가총액 페이지 수 또는 전체 종목 수 변경.')
+        for row in rows:
             try:
-                frame = stock.get_market_net_purchases_of_equities(stamp, stamp, market, investor)
-                if frame.empty:
-                    raise ValueError('empty')
-                rows.extend({'name': str(row['종목명']), 'ticker': str(ticker), 'market': market,
-                             'value': int(row['순매수거래대금'])} for ticker, row in frame.iterrows()
-                            if row['순매수거래대금'] > 0)
-            except Exception:
-                ok = False
-                result['warnings'].append(f'{market} {investor} 순매수 미수집 (휴장 또는 제공처 오류).')
-        result['investors'][investor] = {'status': 'ok' if ok else 'partial' if rows else 'unavailable',
-                                         'rows': sorted(rows, key=lambda x: -x['value'])[:10]}
-    return result
+                if row['basDt'] != day.strftime('%Y%m%d') or row['mrktCls'] != market:
+                    raise MarketError('시가총액 기준일 또는 시장 불일치.')
+                code = str(row['srtnCd']).strip()
+                value = str(row['mrktTotAmt']).strip()
+                if not re.fullmatch(r'[0-9A-Z]{6}', code) or not re.fullmatch(r'[0-9]+', value):
+                    raise MarketError('시가총액 종목코드 또는 값 오류.')
+                if code in caps:
+                    raise MarketError('시가총액 중복 종목.')
+                caps[code] = int(value)
+            except (KeyError, TypeError, AttributeError):
+                raise MarketError('시가총액 필수 항목 누락.') from None
+        if len(caps) == expected:
+            return caps
+    raise MarketError('시가총액 페이지 제한 초과.')
+
+
+def collect(day, session=None):
+    report_day = date.fromisoformat(day)
+    key = os.environ.get('FSC_PUBLIC_DATA_KEY', '').strip()
+    if not key:
+        return unavailable(day, '공공데이터 인증키 미설정: FSC_PUBLIC_DATA_KEY 등록이 필요합니다.')
+    session = session or requests.Session()
+    session.mount('https://', HTTPAdapter(max_retries=Retry(
+        total=1, backoff_factor=0.5, status_forcelist=[429, 500, 502, 503, 504])))
+    try:
+        for offset in range(1, MAX_LOOKBACK + 1):
+            candidate = report_day - timedelta(days=offset)
+            if candidate.weekday() >= 5:
+                continue
+            a = fetch_market(session, key, candidate, 'KOSPI')
+            b = fetch_market(session, key, candidate, 'KOSDAQ')
+            if not a and not b:
+                # Weekend/holiday or not yet published. Try an earlier session.
+                continue
+            if not a or not b or set(a).intersection(b):
+                raise MarketError('코스피·코스닥 시가총액 자료가 불완전합니다.')
+            caps = {k: v for k, v in {**a, **b}.items() if v > 0}
+            if not any(v > 0 for v in a.values()) or not any(v > 0 for v in b.values()):
+                raise MarketError('유효한 시가총액이 없는 시장이 있습니다.')
+            return {'date': day, 'source': SOURCE, 'caps': caps,
+                    'caps_as_of': candidate.isoformat(), 'caps_status': 'ok', 'warnings': []}
+    except MarketError as error:
+        return unavailable(day, str(error))
+    return unavailable(day, '최근 10일 내 공공데이터 시가총액을 확인하지 못했습니다.')
 
 
 if __name__ == '__main__':

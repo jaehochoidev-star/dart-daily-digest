@@ -104,8 +104,8 @@ def market_data(day):
                            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
             return json.loads(target.read_text(encoding='utf-8'))
         except (subprocess.SubprocessError, OSError, ValueError):
-            return {'caps': {}, 'gainers': [], 'investors': {},
-                    'warnings': ['시장 데이터 수집 실패: 시가총액·순매수·급등 종목을 확인할 수 없습니다.']}
+            from market import unavailable
+            return unavailable(day, '공공데이터 시가총액 수집 실패. DART 공시만 수집합니다.')
 
 
 def collect(day, dart, market):
@@ -133,7 +133,9 @@ def collect(day, dart, market):
         sections[group].append(row)
     for rows in sections.values():
         rows.sort(key=lambda x: (-(x['market_cap'] or 0), x['corp_name'], x['rcept_no']))
-    return {'schema_version': 1, 'date': day, 'generated_at': datetime.now(KST).isoformat(),
+    # Retain the linked values and provenance, not the entire daily market feed.
+    market = {k: v for k, v in market.items() if k not in ('caps', 'gainers', 'gainers_status', 'investors')}
+    return {'schema_version': 2, 'date': day, 'generated_at': datetime.now(KST).isoformat(),
             'total_disclosures': len(all_rows), 'sections': sections,
             'market': market, 'warnings': list(dict.fromkeys(warnings))}
 

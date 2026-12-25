@@ -19,15 +19,14 @@ def fixture(day='2026-10-06'):
 
 
 class Tests(unittest.TestCase):
-    def test_missing_krx_credentials_are_not_zero_results(self):
+    def test_missing_public_data_credentials_are_not_zero_results(self):
         with patch.dict('os.environ', {}, clear=True):
             market = collect_market('2026-10-06')
-        self.assertEqual(market['gainers_status'], 'unavailable')
-        self.assertIn('KRX 로그인 미설정', market['warnings'][0])
-
-    def test_weekend_skips_market_requests(self):
-        market = collect_market('2026-10-04')
-        self.assertEqual(market['gainers_status'], 'closed')
+        self.assertEqual(market['caps_status'], 'unavailable')
+        self.assertIsNone(market['caps_as_of'])
+        self.assertIn('FSC_PUBLIC_DATA_KEY', market['warnings'][0])
+        self.assertNotIn('gainers', market)
+        self.assertNotIn('investors', market)
 
     def test_pagination_and_receipt_dedup(self):
         dart = Dart('test')
@@ -89,7 +88,31 @@ class Tests(unittest.TestCase):
             self.assertNotIn('<script>alert(1)</script>', page)
             self.assertIn('&lt;script&gt;', page)
             self.assertTrue((root / 'site/months/2026-10.html').exists())
-            self.assertIn('결과 없음으로 판단할 수 없습니다', page)
+            self.assertNotIn('투자자 순매수', page)
+            self.assertNotIn('급등 종목 스캔', page)
+            self.assertIn('이전 보관 기록', page)
+
+    def test_new_report_keeps_source_date_and_hides_market_rankings(self):
+        dart = Dart('test')
+        row = {'corp_name': '테스트', 'stock_code': '000001',
+               'report_nm': '단일판매ㆍ공급계약체결', 'rcept_no': '20261006000001'}
+        market = {'caps': {'000001': 12300000000, '999999': 999}, 'caps_as_of': '2026-10-05',
+                  'caps_status': 'ok', 'source': '금융위원회 주식시세정보', 'warnings': [],
+                  'gainers': [{'name': 'REMOVED-GAINER'}],
+                  'investors': {'개인': {'rows': [{'name': 'REMOVED-INVESTOR'}]}}}
+        with patch.object(dart, 'disclosures', return_value=[row]):
+            report = collect('2026-10-06', dart, market)
+        self.assertEqual(report['sections'][CATEGORIES[0]][0]['market_cap'], 12300000000)
+        self.assertEqual(report['schema_version'], 2)
+        self.assertNotIn('caps', report['market'])
+        self.assertNotIn('gainers', report['market'])
+        self.assertNotIn('investors', report['market'])
+        page = report_body(report)
+        self.assertIn('시가총액 기준일: 2026-10-05', page)
+        self.assertIn('123억', page)
+        self.assertNotIn('2026-10-06 · 시가총액', page)
+        self.assertNotIn('REMOVED-GAINER', page)
+        self.assertNotIn('REMOVED-INVESTOR', page)
 
     def test_protect_complete_report(self):
         with tempfile.TemporaryDirectory() as tmp:

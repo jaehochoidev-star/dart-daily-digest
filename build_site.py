@@ -39,6 +39,14 @@ def report_body(report):
         body += '<div class="notice">화면 확인용 가상 데이터입니다. 실제 공시·시세가 아닙니다.</div>'
     body += f'<div class="summary"><div><span>주요 공시</span><strong>{count}<small>건</small></strong></div><div><span>전체 조회 공시</span><strong>{report["total_disclosures"]}<small>건</small></strong></div><div><span>수집 상태</span><strong class="status">{"일부 미수집" if report.get("warnings") else "수집 완료"}</strong></div></div>'
     body += f'<p class="meta">수집 시각 {e(report["generated_at"])} · 당일 접수 공시 기준 · 시가총액 큰 순</p>'
+    market = report.get('market', {})
+    if report.get('schema_version', 1) >= 2:
+        if market.get('caps_status') == 'ok' and market.get('caps_as_of'):
+            body += f'<p class="meta">시가총액 기준일: {e(market["caps_as_of"])} · 금융위원회 주식시세정보 (익영업일 13시 이후 제공) · 공시일과 다를 수 있음</p>'
+        else:
+            body += '<p class="notice">시가총액 미수집 · 공시는 정상 조회되면 계속 표시합니다.</p>'
+    else:
+        body += '<p class="meta">이전 보관 기록 · 시가총액은 당시 KRX 수집값이며 미수집 값은 표시하지 않습니다.</p>'
     if report.get('warnings'):
         body += '<details class="notice" open><summary>수집 상태 안내</summary><ul>' + ''.join(
             f'<li>{e(w)}</li>' for w in report['warnings']) + '</ul></details>'
@@ -64,25 +72,7 @@ def report_body(report):
             rendered.append(cells)
         headers = ['기업명', '공시 내용'] + (['보고자', '지분 변동', '사유'] if is_holding else []) + ['시가총액', '링크']
         body += table(headers, rendered) + '</section>'
-    market = report.get('market', {})
-    body += '<section><h2>투자자 순매수 <span>KOSPI + KOSDAQ · 상위 10</span></h2><p class="meta">당일 순매수 거래대금 기준 · 양수 종목만 표시</p>'
-    for name in ['외국인', '기관합계', '개인']:
-        data = market.get('investors', {}).get(name, {})
-        body += f'<h3>{name}</h3>'
-        if data.get('status') != 'ok':
-            body += '<p class="notice">일부 또는 전체 데이터 미수집. 휴장 여부와 제공처 상태를 확인하세요.</p>'
-        if data.get('rows') or data.get('status') == 'ok':
-            body += table(['기업명', '시장', '순매수 금액'], [
-                [e(x['name']), e(x['market']), e(money(x['value']))] for x in data.get('rows', [])])
-    body += '</section><section><h2>급등 종목 스캔 <span>당일 +5% 이상</span></h2>'
-    status = market.get('gainers_status', 'unavailable')
-    if status != 'ok':
-        body += '<p class="notice">' + ('주말: 시장 데이터 집계 대상이 아닙니다.' if status == 'closed' else '일부 또는 전체 데이터 미수집. 결과 없음으로 판단할 수 없습니다.') + '</p>'
-    if market.get('gainers') or status == 'ok':
-        body += table(['기업명', '시장', '종가', '등락률', '거래대금'], [
-            [e(x['name']), e(x['market']), f'{x["close"]:,}원', f'<span class="up">+{x["change"]:.2f}%</span>', e(money(x['value']))]
-            for x in market.get('gainers', [])])
-    return body + '</section>'
+    return body
 
 
 def shell(title, body, reports, prefix='', selected=''):
@@ -92,7 +82,7 @@ def shell(title, body, reports, prefix='', selected=''):
     return f'''<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)} | DART Daily</title><link rel="stylesheet" href="{prefix}assets/style.css"><script defer src="{prefix}assets/search.js"></script></head><body>
 <a class="skip" href="#main">본문 바로가기</a><header><a class="brand" href="{prefix}index.html"><span class="brand-mark">D</span>DART <b>DAILY</b></a><span class="header-note">평일 저녁, 공시를 한눈에</span><a href="{prefix}archive.html">전체 이력 ↗</a></header>
 <div class="layout"><aside><p class="eyebrow">REPORT ARCHIVE</p><h2>날짜별 리포트</h2><a class="latest" href="{prefix}index.html">최신 리포트 →</a><nav aria-label="월별 이력" class="months">{links}</nav><nav class="dates" aria-label="최근 60일">{dates}</nav><p class="meta">이전 기록은 월별 이력에서<br>확인할 수 있습니다.</p></aside><main id="main">{body}</main></div>
-<footer>출처: <a href="https://opendart.fss.or.kr">금융감독원 DART</a> · KRX (pykrx)<br>공시 제목 기반 자동 분류 · 정정공시 포함 · 미수집 값은 추정하지 않습니다.<br>평일(월~금) 20:00 KST 실행 예정이며 GitHub Actions 상황에 따라 지연될 수 있습니다.</footer></body></html>'''
+<footer>출처: <a href="https://opendart.fss.or.kr">금융감독원 DART</a> · <a href="https://www.data.go.kr/data/15094808/openapi.do">금융위원회 주식시세정보 (공공데이터포털)</a> · 과거 보관 시가총액은 당시 KRX 자료<br>공시 제목 기반 자동 분류 · 정정공시 포함 · 미수집 값은 추정하지 않습니다.<br>평일(월~금) 20:00 KST 실행 예정이며 GitHub Actions 상황에 따라 지연될 수 있습니다.</footer></body></html>'''
 
 
 def archive_body(reports, title):

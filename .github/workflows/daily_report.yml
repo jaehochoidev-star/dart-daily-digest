@@ -3,6 +3,12 @@ name: DART 장 마감 리포트
 on:
   schedule:
     - cron: '0 11 * * 1-5' # 20:00 Asia/Seoul, Monday-Friday
+  push:
+    branches: [main]
+    paths:
+      - 'build_site.py'
+      - 'assets/**'
+      - '.github/workflows/daily_report.yml'
   workflow_dispatch:
     inputs:
       date:
@@ -42,11 +48,10 @@ jobs:
       - name: 수집·보관 검증
         run: python -m unittest discover -s tests -v
       - name: 당일 공시 수집
-        if: ${{ inputs.rebuild_only != true }}
+        if: ${{ github.event_name != 'push' && inputs.rebuild_only != true }}
         env:
           DART_API_KEY: ${{ secrets.DART_API_KEY }}
-          KRX_ID: ${{ secrets.KRX_ID }}
-          KRX_PW: ${{ secrets.KRX_PW }}
+          FSC_PUBLIC_DATA_KEY: ${{ secrets.FSC_PUBLIC_DATA_KEY }}
           REPORT_DATE: ${{ inputs.date }}
           GH_TOKEN: ${{ github.token }}
         shell: bash
@@ -63,6 +68,7 @@ jobs:
       - name: 정적 웹페이지 생성
         run: python build_site.py
       - name: 날짜별 기록 영구 보관
+        if: ${{ github.event_name != 'push' && inputs.rebuild_only != true }}
         env:
           DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
         run: |
