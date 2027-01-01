@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "date": "2027-01-01",
+  "generated_at": "2027-01-02T03:40:21.017646+09:00",
+  "total_disclosures": 0,
+  "sections": {
+    "수주/계약": [],
+    "지분 변동 — 약식보고": [],
+    "실적 변동": [],
+    "자본 변동": [],
+    "M&A/투자": [],
+    "기타 주요경영사항": []
+  },
+  "market": {
+    "date": "2027-01-01",
+    "source": "금융위원회 주식시세정보 (공공데이터포털)",
+    "caps_as_of": null,
+    "caps_status": "unavailable",
+    "warnings": [
+      "공공데이터 인증키 미설정: FSC_PUBLIC_DATA_KEY 등록이 필요합니다."
+    ]
+  },
+  "warnings": [
+    "공공데이터 인증키 미설정: FSC_PUBLIC_DATA_KEY 등록이 필요합니다."
+  ]
+}
